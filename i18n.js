@@ -633,7 +633,7 @@
   const originalText = new WeakMap();
   const originalAttributes = new WeakMap();
   const originalMetadata = new WeakMap();
-  let language = "nl";
+  let language = "en";
   let initialTranslationComplete = false;
 
   try {
